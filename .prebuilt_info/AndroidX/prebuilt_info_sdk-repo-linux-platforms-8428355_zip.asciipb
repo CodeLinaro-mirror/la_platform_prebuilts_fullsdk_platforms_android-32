@@ -1,0 +1,13 @@
+drops {
+  android_build_drop {
+    build_id: "8428355"
+    target: "sdk_phone_x86_64-sdk"
+    source_file: "sdk-repo-linux-platforms-8428355.zip"
+  }
+  dest_file: "sdk-repo-linux-platforms-8428355.zip"
+  version: ""
+  version_group: "AndroidX"
+  git_project: "platform/prebuilts/fullsdk/platforms/android-32"
+  git_branch: "master"
+  transform: TRANSFORM_UNZIP
+}
